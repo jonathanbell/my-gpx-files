@@ -643,5 +643,13 @@
     ],
     "region": "British Columbia",
     "country": "Canada"
+  },
+  "gpx/Trail Running/Mill Hill - Seymour Hill - Stewart Mnt. - Scafe Hill - Nest.gpx": {
+    "coord": [
+      -123.46747,
+      48.4596
+    ],
+    "region": "British Columbia",
+    "country": "Canada"
   }
 }
